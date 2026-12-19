@@ -1,0 +1,72 @@
+# Banco Yepanté de óleos essenciais
+
+Referências publicadas para avaliar a autenticidade de óleos essenciais, reunidas e conferidas a partir da literatura científica e de normas técnicas.
+
+**Curadoria:** André Ceccon Rodrigues de Almeida · [ORCID 0009-0003-4593-2557](https://orcid.org/0009-0003-4593-2557) · Yepanté
+**Licença:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br)
+**Consulta online:** [yepante.com.br](https://yepante.com.br)
+
+*[English summary below](#english)*
+
+> **Em preparação.** Os dados (`oleos.json`) ainda estão em conferência e serão publicados na primeira versão. / *The data file is still being checked and will be published with the first release.*
+
+## O que há aqui
+
+- 24 óleos essenciais, com dados de botânica e química, autenticidade, mercado (sem preços), setores de uso e origem dos nomes.
+- As fontes de cada ficha e a data em que ela foi conferida.
+- O tipo de prova de autenticidade indicado para cada óleo:
+
+| Tipo de prova | Óleos | O que observa |
+|---|---|---|
+| Quiral | 16 | A proporção entre as formas espelhadas, (R) e (S), de um composto |
+| Perfil | 7 | O conjunto e as proporções dos componentes |
+| Isotópica | 1 | A assinatura de isótopos, como os de carbono e hidrogênio |
+
+## O que este banco não é
+
+- **Não contém medições próprias.** Os valores vêm de publicações de terceiros, citadas em cada ficha.
+- **Não é um laudo.** Estar dentro de uma faixa publicada não prova que uma amostra é autêntica, e estar fora não prova fraude. Espécie, origem, quimiotipo e safra também mudam a composição.
+- **Não substitui as normas.** Para uso regulatório ou comercial, consulte a edição vigente da norma citada.
+- **Não traz indicação terapêutica.**
+
+## Arquivos
+
+| Arquivo | Conteúdo |
+|---|---|
+| `oleos.json` | O banco completo |
+| `CITATION.cff` | Como citar |
+| `.zenodo.json` | Metadados do registro no Zenodo |
+| `LICENSE` | Texto da licença CC BY 4.0 |
+
+O português é a versão de referência. A tradução para o inglês é sincronizada em lotes e pode estar atrás do texto em português.
+
+## Como citar
+
+Use o botão **Cite this repository**, no GitHub, ou a citação da página do Zenodo. Cite o DOI da versão que você usou, para que outras pessoas encontrem os mesmos dados.
+
+Ao usar um valor específico, cite também a fonte original indicada na ficha.
+
+## Licença
+
+A CC BY 4.0 permite copiar, adaptar e usar os dados, inclusive comercialmente, com crédito à fonte e indicação das mudanças feitas.
+
+Ela cobre a seleção, a organização e os textos da Yepanté. Não cobre as publicações e normas citadas, que pertencem aos seus titulares, nem o nome e a marca Yepanté.
+
+## Encontrou um erro?
+
+Abra uma *issue* neste repositório ou escreva para andre.ceccon@yepante.com.br, de preferência com a fonte. As correções são públicas e datadas.
+
+---
+
+<a id="english"></a>
+
+## English
+
+**Yepanté essential oils database.** Published reference data for assessing the authenticity of 24 essential oils, compiled and checked from the scientific literature and technical standards.
+
+- **No original measurements.** Values come from third-party publications, cited in each entry.
+- **Not a certificate of analysis.** Falling within a published range does not prove a sample is authentic, and falling outside it does not prove fraud.
+- **Language.** Portuguese is the reference version; the English translation is updated in batches and may lag behind.
+- **Citing.** Cite the DOI of the version you used and, for specific values, the original source given in the entry.
+- **Licence.** CC BY 4.0 covers Yepanté's selection, arrangement and text. It does not cover the cited publications and standards, or the Yepanté name and brand.
+- **Corrections.** Open an issue or write to andre.ceccon@yepante.com.br.

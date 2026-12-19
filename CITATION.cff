@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Se você usar estes dados, cite-os como indicado abaixo. / If you use this dataset, please cite it as below."
+type: dataset
+title: "Banco Yepanté de óleos essenciais: referências publicadas para avaliar a autenticidade"
+version: 1.2.0
+authors:
+  - family-names: "Ceccon Rodrigues de Almeida"
+    given-names: "André"
+    orcid: "https://orcid.org/0009-0003-4593-2557"
+    affiliation: "Yepanté"
+license: CC-BY-4.0
+url: "https://yepante.com.br"
+repository-code: "https://github.com/Yepante/banco-oleos-essenciais"
+keywords:
+  - óleos essenciais
+  - autenticidade
+  - análise quiral
+  - essential oils
+  - authenticity
+  - chiral analysis
