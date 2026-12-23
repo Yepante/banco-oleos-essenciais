@@ -1,7 +1,7 @@
 {
-  "title": "Banco Yepanté de óleos essenciais: referências publicadas para avaliar a autenticidade",
+  "title": "Banco de óleos essenciais Yepanté",
   "upload_type": "dataset",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "<p>Referências publicadas para avaliar a autenticidade de 24 óleos essenciais, reunidas e conferidas a partir da literatura científica e de normas técnicas. Cada ficha traz as suas fontes, a data de conferência e o tipo de prova indicado: quiral, perfil ou isotópica. O banco não contém medições próprias e não substitui um laudo nem as normas citadas.</p><p><strong>English:</strong> Published reference data for assessing the authenticity of 24 essential oils, compiled and checked from the scientific literature and technical standards. Each entry gives its sources, the date it was checked and the suggested type of evidence: chiral, profile or isotopic. The database contains no original measurements and does not replace a certificate of analysis or the cited standards.</p>",
   "access_right": "open",
   "license": "cc-by-4.0",
@@ -21,4 +21,4 @@
       "scheme": "url"
     }
   ],
-  "creators": [{"name": "Ceccon Rodrigues de Almeida, André", "affiliation": "Yepanté", "orcid": "0009-0003-4593-2557"}] }
+  "creators": [{"name": "Ceccon, André", "affiliation": "Yepanté", "orcid": "0009-0003-4593-2557"}] }

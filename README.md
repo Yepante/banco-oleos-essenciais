@@ -1,4 +1,4 @@
-# Banco Yepanté de óleos essenciais
+# Banco de óleos essenciais Yepanté
 
 Referências publicadas para avaliar a autenticidade de óleos essenciais, reunidas e conferidas a partir da literatura científica e de normas técnicas.
 
