@@ -1,6 +1,6 @@
 # Banco de óleos essenciais Yepanté
 
-Referências publicadas para avaliar a autenticidade de óleos essenciais, reunidas e conferidas a partir da literatura científica e de normas técnicas.
+Referências publicadas para avaliar a autenticidade de óleos essenciais, reunidas a partir da literatura científica e de normas técnicas. A conferência das fichas está em andamento.
 
 **Curadoria:** André Ceccon Rodrigues de Almeida · [ORCID 0009-0003-4593-2557](https://orcid.org/0009-0003-4593-2557) · Yepanté
 **Licença:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br)
@@ -8,7 +8,7 @@ Referências publicadas para avaliar a autenticidade de óleos essenciais, reuni
 
 *[English summary below](#english)*
 
-> **Em preparação.** Os dados (`oleos.json`) ainda estão em conferência e serão publicados na primeira versão. / *The data file is still being checked and will be published with the first release.*
+> **Em preparação.** O arquivo `oleos.json` entrará aqui na primeira versão. Até lá, está em [yepante.com.br/dados](https://yepante.com.br/dados/). / *The data file will be added here with the first release. Until then, it is available at [yepante.com.br/en/data](https://yepante.com.br/en/data/).*
 
 ## O que há aqui
 
@@ -42,7 +42,7 @@ O português é a versão de referência. A tradução para o inglês é sincron
 
 ## Como citar
 
-Use o botão **Cite this repository**, no GitHub, ou a citação da página do Zenodo. Cite o DOI da versão que você usou, para que outras pessoas encontrem os mesmos dados.
+Use o botão **Cite this repository**, no GitHub, e indique a versão que você usou. Enquanto não houver DOI, cite a versão e o endereço yepante.com.br/dados/.
 
 Ao usar um valor específico, cite também a fonte original indicada na ficha.
 
@@ -62,11 +62,11 @@ Abra uma *issue* neste repositório ou escreva para andre.ceccon@yepante.com.br,
 
 ## English
 
-**Yepanté essential oils database.** Published reference data for assessing the authenticity of 24 essential oils, compiled and checked from the scientific literature and technical standards.
+**Yepanté essential oils database.** Published reference data for assessing the authenticity of 24 essential oils, compiled from the scientific literature and technical standards. Checking of the entries is in progress.
 
 - **No original measurements.** Values come from third-party publications, cited in each entry.
 - **Not a certificate of analysis.** Falling within a published range does not prove a sample is authentic, and falling outside it does not prove fraud.
 - **Language.** Portuguese is the reference version; the English translation is updated in batches and may lag behind.
-- **Citing.** Cite the DOI of the version you used and, for specific values, the original source given in the entry.
+- **Citing.** Until there is a DOI, cite the version and yepante.com.br/en/data/. For specific values, also cite the original source given in the entry.
 - **Licence.** CC BY 4.0 covers Yepanté's selection, arrangement and text. It does not cover the cited publications and standards, or the Yepanté name and brand.
 - **Corrections.** Open an issue or write to andre.ceccon@yepante.com.br.
