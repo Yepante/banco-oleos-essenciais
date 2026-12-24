@@ -48,7 +48,7 @@ Ao usar um valor específico, cite também a fonte original indicada na ficha.
 
 ## Licença
 
-A CC BY 4.0 permite copiar, adaptar e usar os dados, inclusive comercialmente, com crédito à fonte e indicação das mudanças feitas.
+A CC BY 4.0 permite copiar, adaptar e usar os dados, inclusive comercialmente, com crédito à fonte, link para a licença e indicação das mudanças feitas.
 
 Ela cobre a seleção, a organização e os textos da Yepanté. Não cobre as publicações e normas citadas, que pertencem aos seus titulares, nem o nome e a marca Yepanté.
 
@@ -68,5 +68,5 @@ Abra uma *issue* neste repositório ou escreva para andre.ceccon@yepante.com.br,
 - **Not a certificate of analysis.** Falling within a published range does not prove a sample is authentic, and falling outside it does not prove fraud.
 - **Language.** Portuguese is the reference version; the English translation is updated in batches and may lag behind.
 - **Citing.** Until there is a DOI, cite the version and yepante.com.br/en/data/. For specific values, also cite the original source given in the entry.
-- **Licence.** CC BY 4.0 covers Yepanté's selection, arrangement and text. It does not cover the cited publications and standards, or the Yepanté name and brand.
+- **Licence.** CC BY 4.0 allows copying, adapting and using the data, including commercially, with credit to the source, a link to the licence and an indication of any changes. It covers Yepanté's selection, arrangement and text. It does not cover the cited publications and standards, or the Yepanté name and brand.
 - **Corrections.** Open an issue or write to andre.ceccon@yepante.com.br.
